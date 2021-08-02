@@ -4,9 +4,9 @@ A distinctive perspective (entailing responsibilities and privileges) that a [pa
 
 This perspective is manifested in three general ways:
 
-1. By the behavioral expectations that a party assumes in a protocol. For example, the role of `auctioneer` and the role of `bidder` are expected to behave differently in an `auction` protocol.
+1. By the behavioral expectations that a party assumes in a protocol. For example, in an `auction` protocol, the role of `auctioneer` and the role of `bidder` are expected to behave differently.
 1. By the messages that a party emits and processes.
-1. By the rules that govern how the state of the role evolves.
+1. By the rules that govern how the state of a role evolves.
 
 Like parties, roles are often known at the start of the protocol &mdash; but this is not a requirement.
 
