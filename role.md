@@ -1,13 +1,13 @@
 ## Definition
 
-A distinctive perspective (entailing responsibilities and privileges) that a [party](party) takes in an interaction.
+A distinctive perspective (entailing responsibilities and privileges) that a [party](party) takes in a [protocol](protocol).
 
 This perspective is manifested in three general ways:
 
-1. by the expectations that a party takes on in a protocol (ex. a role may be expected to do something to start a protocol).
-1. by the messages that a party can and does use in the course of the protocol (some messages may be reserved for a single role, while other may used by some if not all roles).
-1. by the state and the transition rules
+1. By the behavioral expectations that a party assumes in a protocol. For example, the role of `auctioneer` and the role of `bidder` are expected to behave differently in an `auction` protocol.
+1. By the messages that a party emits and processes.
+1. By the rules that govern how the state of the role evolves.
 
-Like parties, roles are normally known at the start of the protocol but this is not a requirement.
+Like parties, roles are often known at the start of the protocol &mdash; but this is not a requirement.
 
-In an auction protocol, there are only two roles—auctioneer and bidder—even though there may be many parties involved.
+The number of roles in a protocol is not necessarily equal to the number of participants. In a `classroom` protocol, there may be only two roles, `teacher` and `student` &mdash; but there may be two parties playing the `teacher` role and a dozen playing the `student` role. In a `board-of-trustees` protocol, the `chair` role and a `board-member` role may be assigned to a single party.
