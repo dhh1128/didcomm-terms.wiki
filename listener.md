@@ -9,5 +9,5 @@ In DIDComm, a participant can add a listener to a protocol in two ways:
 1. By relaying plaintext messages.
 1. By including the listener's `keyAgreement` key in a DID doc, and relaying encrypted messages.
 
-In both the human communication and in DIDComm, it is not clear whether a listener is known or desirable to all participants. Listeners may undermine security. However, if they do so, it is because they were invited to do so by an authorized participant. This makes them distinct from [eavesdroppers](eavesdropper], who are never invited.
+In both the human communication and in DIDComm, it is not clear whether a listener is known or desirable to all participants. Listeners may undermine security. However, if they do so, it is because they were invited to do so by an authorized participant. This makes them distinct from [eavesdroppers](eavesdropper), who are never invited.
 
