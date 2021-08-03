@@ -1,6 +1,6 @@
 ## Definition
 
-A recipe for a stateful interaction.
+A recipe for a stateful interaction. When used in DIDComm contexts without any qualifiers, "protocol" often means [DIDComm application-level protocol](didcomm application-level protocol), since it is these types of protocols that DIDComm enables.
 
 ## Examples of the concept
 
