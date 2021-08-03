@@ -1,6 +1,6 @@
 ## Definition
 
-The entities that send and/or receive the messages that embody a [protocol](protocol).
+An entity that sends messages and/or is addressed as the recipient of messages in a [protocol](protocol).
 
 Imagine that Alice wants to introduce Bob to Carol using an `introduction` protocol, and that each of these three [parties](party) has a cloud agent, a laptop, and a phone. If they engage in the protocol using only phones, then the agents on their phones are the *participants*. (Agents on the laptops or in the cloud might be [observers](observers), depending on whether they listen in.)
 
