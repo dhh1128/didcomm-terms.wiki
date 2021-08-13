@@ -1,0 +1,5 @@
+## Definition
+
+The set of things that are within the direct scope of control of a particular identity, and that are expected to be loyal to the interests of that identity. Often shortened to just "domain" when SSI is understood to be the context. Alice's phone, laptop, and cloud services she directly controls are part of her sovereign domain; her ISP and the entities that she communicates with are not.
+
+When something crosses a sovereign domain boundary, important trust issues arise. This does not mean that trust *within* a domain is automatic or perfect &mdash; zero-trust architecture is a recommended paradigm. However, the attitude of Alice toward malicious actors is different on either side of Alice's domain boundary. *Outside* the boundary, Alice does nothing to eliminate them; she just compensates. *Inside* the boundary, Alice is assumed to have the ability (and preference &mdash; perhaps even the responsibility) to eliminate them.
