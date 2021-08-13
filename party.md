@@ -1,6 +1,6 @@
 ## Definition
 
-An entity that is directly involved in achieve the goals of a [protocol](protocol). When a protocol is high-level, parties are typically people or organizations; as protocols become lower-level, parties may be specific pieces of software tasked with detail work through delegation.
+An entity that is directly involved in achieving the goals of a [protocol](protocol). When a protocol is high-level, parties are typically people or organizations; as protocols become lower-level, parties may be specific pieces of software tasked with detail work through delegation.
 
 Imagine a situation where Alice wants a vacation. She engages with a travel agent named Bob. Together, they begin an "arrange a vacation" protocol. Alice is responsible for expressing her parameters and proving her willingness to pay; Bob is responsible for running a bunch of subprotocols to work out the details. Alice and Bob--not software agents they use--are parties to this high-level protocol, since they share responsibility for its goals.
 
